@@ -1,4 +1,3 @@
-```markdown
 # sett
 The den.
 
@@ -35,4 +34,3 @@ Third-party materials retain their own licenses and are not relicensed here.
 See [LICENSE-MIT](LICENSE-MIT) and [LICENSE-CC-BY-4.0](LICENSE-CC-BY-4.0) for full terms.
 
 Copyright © 2026 Michael Roby II (Bloodbadger). All rights reserved except as expressly licensed above.
-```
