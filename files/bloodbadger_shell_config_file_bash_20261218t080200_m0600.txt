@@ -1,4 +1,9 @@
+#bloodbadger_shell_config_file_bash_20261218t080200_m0600.txt
+
 #Bloodbadger's shell config file for Bash
+#Michael Roby II
+#20261218t080200_m0600
+#======
 
 #Subshell alert if SHLVL > 1
 if [[ $SHLVL -gt 1 ]]; then
