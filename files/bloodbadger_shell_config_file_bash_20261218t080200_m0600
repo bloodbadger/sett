@@ -1,0 +1,24 @@
+#Bloodbadger's shell config file for Bash
+
+#Subshell alert if SHLVL > 1
+if [[ $SHLVL -gt 1 ]]; then
+  echo -e "\033[0;31m  Entered subshell level $SHLVL\033[0m"
+fi
+
+#Current git branch, if any
+git_branch() {
+  local b
+  b=$(git branch --show-current 2>/dev/null) && [ -n "$b" ] && printf '%s ' "$b"
+}
+
+#Color-coded prompt: red user for root or magenta otherwise with colored user and host
+if [[ $EUID -eq 0 ]]; then
+  USERCOLOR='\[\e[31m\]'
+else
+  USERCOLOR='\[\e[35m\]'
+fi
+PS1="${USERCOLOR}\u@\h \[\e[36m\]\w \[\e[32m\]\$(git_branch)\[\e[33m\]\\$\[\e[0m\] "
+. "$HOME/.cargo/env"
+
+#Homebrew installs into Applications on macOS
+export HOMEBREW_CASK_OPTS="--appdir=~/Applications"
