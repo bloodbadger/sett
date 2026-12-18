@@ -1,0 +1,15 @@
+#bloodbadger_ghostty_terminal_config_file_20261218t080500_m0600.txt
+
+#Bloodbadger's ghostty terminal config file
+#Michael Roby II
+#20261218t080500_m0600
+#======
+
+background = 000000
+foreground = ffffff
+cursor-color = ffffff
+font-family = JetBrains Mono
+font-style = Regular
+font-size = 20
+window-decoration = true
+confirm-close-surface = true
